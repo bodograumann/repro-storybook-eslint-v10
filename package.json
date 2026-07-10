@@ -1,0 +1,9 @@
+{
+  "name": "repro-eslint-await",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "eslint": "^10.6.0",
+    "eslint-plugin-storybook": "^10.4.6"
+  }
+}
